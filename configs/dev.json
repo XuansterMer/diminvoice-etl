@@ -1,0 +1,5 @@
+{
+  "source_path": "abfss://silver-sts@rsv0marketsuat0efdw.dfs.core.windows.net/uc-poc/diminvoice/",
+  "output_table": "southeastasia_extollo_platform_ms_ap_markets_uat_adbv.uc_poc.DAB_diminvoice_loaded",
+  "dedup_columns": []
+}
